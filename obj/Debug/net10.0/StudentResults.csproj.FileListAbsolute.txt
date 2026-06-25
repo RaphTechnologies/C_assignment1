@@ -1,0 +1,14 @@
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\bin\Debug\net10.0\StudentResults.exe
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\bin\Debug\net10.0\StudentResults.deps.json
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\bin\Debug\net10.0\StudentResults.runtimeconfig.json
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\bin\Debug\net10.0\StudentResults.dll
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\bin\Debug\net10.0\StudentResults.pdb
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\obj\Debug\net10.0\StudentResults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\obj\Debug\net10.0\StudentResults.AssemblyInfoInputs.cache
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\obj\Debug\net10.0\StudentResults.AssemblyInfo.cs
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\obj\Debug\net10.0\StudentResults.csproj.CoreCompileInputs.cache
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\obj\Debug\net10.0\StudentResults.dll
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\obj\Debug\net10.0\refint\StudentResults.dll
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\obj\Debug\net10.0\StudentResults.pdb
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\obj\Debug\net10.0\StudentResults.genruntimeconfig.cache
+C:\Users\GAD TECHNOLOGIES\Desktop\C_assignment1\obj\Debug\net10.0\ref\StudentResults.dll
